@@ -17,10 +17,9 @@ router.post('/create', auchCheck, isAdmin, createProduct)
 router.delete('/:id', auchCheck, isAdmin, deleteproduct)
 
 //  update product
-router.put('/:id', isAdmin, updateProduct)
+router.put('/:id', auchCheck, isAdmin, updateProduct)
 
 
 module.exports = router;
-
 
 
